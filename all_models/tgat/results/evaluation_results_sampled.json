@@ -1,0 +1,12 @@
+{
+  "eval_type": "sampled",
+  "num_pairs": 400000,
+  "auc": 0.8695483813494245,
+  "ap": 0.417906473149177,
+  "dataset_config": {
+    "delta": 1,
+    "cutoff": 0,
+    "minedge": 1
+  },
+  "model_epoch": 2
+}
